@@ -63,3 +63,9 @@ python3 campaign_orchestrator.py preflight --config campaign_plan.template.json
 ```
 
 Este comando autentica, consulta la configuración actual y comprueba la conectividad con el AP, el SM y la Raspberry Pi. No modifica la frecuencia, el ancho de canal ni otros parámetros del radio.
+
+## Datos y cita
+
+Este repositorio contiene el código y la documentación del experimento. Los datos de medición, los resultados analíticos y el script que reproduce los contrastes confirmatorios están depositados en Zenodo, con DOI [10.5281/zenodo.24963167](https://doi.org/10.5281/zenodo.24963167). El acceso a los archivos está en embargo hasta la aceptación del artículo asociado. Los datos no se replican aquí.
+
+Código: licencia MIT (`LICENSE`). Datos y documentos del depósito: CC BY 4.0. Para citar el trabajo, véase `CITATION.cff`.
