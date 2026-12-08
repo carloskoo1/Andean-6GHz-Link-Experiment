@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the Zenodo deposit."
+title: "Andean 6 GHz link experiment: code and documentation"
+type: software
+license: MIT
+repository-code: "https://github.com/carloskoo1/andean-6ghz-link-experiment"
+doi: "10.5281/zenodo.24963167"
+authors:
+  - family-names: "Koo Labrín"
+    given-names: "Carlos J."
+    affiliation: "Universidad Nacional de Cajamarca"
+  - family-names: "Mendo Urbina"
+    given-names: "Luisita A."
+    affiliation: "Universidad Nacional de Cajamarca"
+  - family-names: "Sánchez Cáceres"
+    given-names: "Víctor"
+    affiliation: "Universidad Nacional de Cajamarca"

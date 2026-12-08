@@ -6,3 +6,8 @@ campaign_runtime/campaign_state.json
 campaign_runtime/executor.lock
 campaign_runtime/executor_failure.json
 campaign_runtime/labeled_exports/
+
+# Datos de cierre: solo en Zenodo, nunca en este repositorio
+closure_*/
+zenodo_release*/
+*.zip
