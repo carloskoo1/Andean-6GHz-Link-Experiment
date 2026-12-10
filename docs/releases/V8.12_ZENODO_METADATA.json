@@ -1,0 +1,31 @@
+{
+  "title": "Andean 6 GHz Link Experiment — Luisita thesis V8.12 review materials",
+  "version": "8.12-review",
+  "upload_type": "dataset",
+  "description": "Review package documenting the methodological rationale, objective traceability, and statistical interpretation for the Luisita thesis. The package distinguishes scheduled prospective windows of up to 12 hours from the 9-hour civil-hour eligibility minimum, explains the 42 planned and 38 eligible exposures, and documents the median per exposure as the primary response.",
+  "creators": [
+    {
+      "name": "Mendo Urbina, L. A."
+    },
+    {
+      "name": "Koo Labrín, C. J."
+    }
+  ],
+  "keywords": [
+    "radioenlace",
+    "throughput TCP",
+    "diseño factorial 3x2",
+    "concordancia entre fases",
+    "reproducibilidad",
+    "telecomunicaciones"
+  ],
+  "notes": "Review version for academic observations. Do not treat as the final institutional thesis record until the university review is complete. Preserve the existing O5 DOI as historical evidence.",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24447830",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "license": "CC-BY-4.0"
+}
